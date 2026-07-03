@@ -1,4 +1,4 @@
 import sys
-if sys.prefix == '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default':
+if sys.prefix == '/usr':
     sys.real_prefix = sys.prefix
-    sys.prefix = sys.exec_prefix = '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg'
+    sys.prefix = sys.exec_prefix = '/mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/install/camera_processing_pkg'
