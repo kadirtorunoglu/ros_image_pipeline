@@ -1,0 +1,16 @@
+[13.555s] Invoking command in '/mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/src/camera_processing_pkg': PYTHONPATH=/mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/build/camera_processing_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_processing_pkg build --build-base /mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/build/camera_processing_pkg/build install --record /mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/build/camera_processing_pkg/install.log --install-scripts $base/lib/camera_processing_pkg --single-version-externally-managed install_data
+[17.219s] running egg_info
+[17.446s] writing ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/PKG-INFO
+[17.467s] writing dependency_links to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/dependency_links.txt
+[17.479s] writing entry points to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/entry_points.txt
+[17.492s] writing requirements to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/requires.txt
+[17.501s] writing top-level names to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/top_level.txt
+[17.758s] reading manifest file '../../build/camera_processing_pkg/camera_processing_pkg.egg-info/SOURCES.txt'
+[17.955s] writing manifest file '../../build/camera_processing_pkg/camera_processing_pkg.egg-info/SOURCES.txt'
+[17.961s] running build
+[17.963s] running build_py
+[18.074s] running install
+[18.093s] running install_lib
+[18.297s] copying /mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg/image_node.py -> /mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg
+[19.100s] error: [Errno 1] Operation not permitted
+[19.158s] Invoked command in '/mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/src/camera_processing_pkg' returned '1': PYTHONPATH=/mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/build/camera_processing_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_processing_pkg build --build-base /mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/build/camera_processing_pkg/build install --record /mnt/c/Users/Husein Abdullozoda/Desktop/ros_image_pipeline/build/camera_processing_pkg/install.log --install-scripts $base/lib/camera_processing_pkg --single-version-externally-managed install_data

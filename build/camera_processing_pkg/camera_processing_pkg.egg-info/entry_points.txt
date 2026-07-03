@@ -1,0 +1,2 @@
+[console_scripts]
+image_node = camera_processing_pkg.image_node:main
