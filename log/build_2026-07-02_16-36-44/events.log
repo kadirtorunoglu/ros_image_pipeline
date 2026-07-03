@@ -1,0 +1,66 @@
+[0.000000] (-) TimerEvent: {}
+[0.000431] (camera_processing_pkg) JobQueued: {'identifier': 'camera_processing_pkg', 'dependencies': OrderedDict()}
+[0.001515] (camera_processing_pkg) JobStarted: {'identifier': 'camera_processing_pkg'}
+[0.100124] (-) TimerEvent: {}
+[0.205942] (-) TimerEvent: {}
+[0.308122] (-) TimerEvent: {}
+[0.413378] (-) TimerEvent: {}
+[0.514188] (-) TimerEvent: {}
+[0.614626] (-) TimerEvent: {}
+[0.719851] (-) TimerEvent: {}
+[0.825029] (-) TimerEvent: {}
+[0.925804] (-) TimerEvent: {}
+[1.027166] (-) TimerEvent: {}
+[1.130179] (-) TimerEvent: {}
+[1.230809] (-) TimerEvent: {}
+[1.331127] (-) TimerEvent: {}
+[1.431713] (-) TimerEvent: {}
+[1.532331] (-) TimerEvent: {}
+[1.634540] (-) TimerEvent: {}
+[1.737315] (-) TimerEvent: {}
+[1.840842] (-) TimerEvent: {}
+[1.943209] (-) TimerEvent: {}
+[2.045229] (-) TimerEvent: {}
+[2.100407] (camera_processing_pkg) Command: {'cmd': ['/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/bin/python3.12', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/camera_processing_pkg', 'build', '--build-base', '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build', 'install', '--record', '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/install.log', '--install-scripts', '$base/lib/camera_processing_pkg', '--single-version-externally-managed', 'install_data'], 'cwd': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/src/camera_processing_pkg', 'env': {'TERM_PROGRAM': 'Apple_Terminal', 'PROJ_DATA': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/share/proj', 'PIXI_IN_SHELL': '1', 'SHELL': '/bin/zsh', 'TERM': 'xterm-256color', 'TMPDIR': '/var/folders/mf/ckv5sdr12ydgghkbl7ncglkw0000gn/T/', 'CONDA_SHLVL': '1', 'TERM_PROGRAM_VERSION': '445.1', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'ROS_PYTHON_VERSION': '3', 'PIXI_ENVIRONMENT_NAME': 'default', 'COLCON_PREFIX_PATH': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install', 'ROS_VERSION': '2', 'TERM_SESSION_ID': 'EFBD3ACE-2920-458D-9A90-63F2445B22F4', 'AMENT_PREFIX_PATH': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg:/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default', 'USER': 'kadirtorunoglu', 'PIXI_EXE': '/Users/kadirtorunoglu/.pixi/bin/pixi', 'SSH_AUTH_SOCK': '/private/tmp/com.apple.launchd.wgZCVZHhhK/Listeners', '__CF_USER_TEXT_ENCODING': '0x1F5:0x23:0x18', 'ROS_OS_OVERRIDE': 'conda:osx', 'PIXI_PROJECT_MANIFEST': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/pixi.toml', 'PATH': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/bin:/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/bin:/Users/kadirtorunoglu/.pixi/bin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin', 'GSETTINGS_SCHEMA_DIR': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/share/glib-2.0/schemas', 'PROJ_NETWORK': 'ON', 'XML_CATALOG_FILES': 'file:///Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/etc/xml/catalog file:///etc/xml/catalog', 'LaunchInstanceID': '83605F13-FCC1-4932-ABB9-AF703B126E4B', 'PIXI_PROJECT_NAME': 'my_ros2_project', 'CONDA_PREFIX': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default', '__CFBundleIdentifier': 'com.apple.Terminal', 'PIXI_PROMPT': '(my_ros2_project)', 'PWD': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg', 'COLCON': '1', 'LANG': 'tr_TR.UTF-8', 'XPC_FLAGS': '0x0', 'PIXI_ENVIRONMENT_PLATFORMS': 'osx-64', 'XPC_SERVICE_NAME': '0', 'PIXI_PROJECT_ROOT': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline', 'SHLVL': '3', 'HOME': '/Users/kadirtorunoglu', 'ROS_DISTRO': 'humble', 'PYTHONPATH': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/prefix_override:/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages:/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages:/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/lib/python312/site-packages:/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/lib/python3.12/site-packages', 'LOGNAME': 'kadirtorunoglu', 'PIXI_PROJECT_VERSION': '0.1.0', 'CONDA_DEFAULT_ENV': 'my_ros2_project', 'ROS_LOCALHOST_ONLY': '0', 'SECURITYSESSIONID': '186a4', 'ROS_ETC_DIR': '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/etc/ros', '_': '/usr/bin/env'}, 'shell': False}
+[2.148321] (-) TimerEvent: {}
+[2.253476] (-) TimerEvent: {}
+[2.358662] (-) TimerEvent: {}
+[2.376703] (camera_processing_pkg) StderrLine: {'line': b"/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/lib/python3.12/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'\n"}
+[2.377060] (camera_processing_pkg) StderrLine: {'line': b'  warnings.warn(msg)\n'}
+[2.463739] (-) TimerEvent: {}
+[2.568902] (-) TimerEvent: {}
+[2.580864] (camera_processing_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[2.614081] (camera_processing_pkg) StdoutLine: {'line': b'writing ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/PKG-INFO\n'}
+[2.615153] (camera_processing_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/dependency_links.txt\n'}
+[2.615819] (camera_processing_pkg) StdoutLine: {'line': b'writing entry points to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/entry_points.txt\n'}
+[2.616383] (camera_processing_pkg) StdoutLine: {'line': b'writing requirements to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/requires.txt\n'}
+[2.616785] (camera_processing_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/top_level.txt\n'}
+[2.673981] (-) TimerEvent: {}
+[2.693850] (camera_processing_pkg) StdoutLine: {'line': b"reading manifest file '../../build/camera_processing_pkg/camera_processing_pkg.egg-info/SOURCES.txt'\n"}
+[2.697203] (camera_processing_pkg) StdoutLine: {'line': b"writing manifest file '../../build/camera_processing_pkg/camera_processing_pkg.egg-info/SOURCES.txt'\n"}
+[2.697640] (camera_processing_pkg) StdoutLine: {'line': b'running build\n'}
+[2.697874] (camera_processing_pkg) StdoutLine: {'line': b'running build_py\n'}
+[2.698221] (camera_processing_pkg) StdoutLine: {'line': b'copying camera_processing_pkg/image_node.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg\n'}
+[2.698898] (camera_processing_pkg) StdoutLine: {'line': b'copying camera_processing_pkg/__init__.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg\n'}
+[2.699396] (camera_processing_pkg) StdoutLine: {'line': b'copying camera_processing_pkg/utils.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg\n'}
+[2.701811] (camera_processing_pkg) StdoutLine: {'line': b'copying camera_processing_pkg/filters.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg\n'}
+[2.705079] (camera_processing_pkg) StdoutLine: {'line': b'running install\n'}
+[2.712798] (camera_processing_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[2.746054] (camera_processing_pkg) StdoutLine: {'line': b'copying /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg/image_node.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg\n'}
+[2.747468] (camera_processing_pkg) StdoutLine: {'line': b'byte-compiling /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg/image_node.py to image_node.cpython-312.pyc\n'}
+[2.749180] (camera_processing_pkg) StdoutLine: {'line': b'running install_data\n'}
+[2.749670] (camera_processing_pkg) StdoutLine: {'line': b'copying resource/camera_processing_pkg -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/share/ament_index/resource_index/packages\n'}
+[2.750300] (camera_processing_pkg) StdoutLine: {'line': b'copying package.xml -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/share/camera_processing_pkg\n'}
+[2.751053] (camera_processing_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.779069] (-) TimerEvent: {}
+[2.793228] (camera_processing_pkg) StdoutLine: {'line': b"removing '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[2.794348] (camera_processing_pkg) StdoutLine: {'line': b'Copying ../../build/camera_processing_pkg/camera_processing_pkg.egg-info to /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg-0.0.0-py3.12.egg-info\n'}
+[2.801841] (camera_processing_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[2.880802] (-) TimerEvent: {}
+[2.986000] (-) TimerEvent: {}
+[3.033252] (camera_processing_pkg) StdoutLine: {'line': b'Installing image_node script to /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/camera_processing_pkg\n'}
+[3.034237] (camera_processing_pkg) StdoutLine: {'line': b"writing list of installed files to '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/install.log'\n"}
+[3.080284] (camera_processing_pkg) CommandEnded: {'returncode': 0}
+[3.087449] (-) TimerEvent: {}
+[3.127228] (camera_processing_pkg) JobEnded: {'identifier': 'camera_processing_pkg', 'rc': 0}
+[3.130022] (-) EventReactorShutdown: {}

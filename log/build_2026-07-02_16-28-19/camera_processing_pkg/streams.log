@@ -1,0 +1,41 @@
+[1.553s] Invoking command in '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/src/camera_processing_pkg': PIXI_PROMPT=(my_ros2_project) PYTHONPATH=/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/prefix_override:/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/bin/python3.12 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_processing_pkg build --build-base /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build install --record /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/install.log --install-scripts $base/lib/camera_processing_pkg --single-version-externally-managed install_data
+[2.223s] /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/lib/python3.12/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[2.224s]   warnings.warn(msg)
+[2.627s] running egg_info
+[2.667s] creating ../../build/camera_processing_pkg/camera_processing_pkg.egg-info
+[2.668s] writing ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/PKG-INFO
+[2.668s] writing dependency_links to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/dependency_links.txt
+[2.668s] writing entry points to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/entry_points.txt
+[2.669s] writing requirements to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/requires.txt
+[2.670s] writing top-level names to ../../build/camera_processing_pkg/camera_processing_pkg.egg-info/top_level.txt
+[2.670s] writing manifest file '../../build/camera_processing_pkg/camera_processing_pkg.egg-info/SOURCES.txt'
+[2.749s] reading manifest file '../../build/camera_processing_pkg/camera_processing_pkg.egg-info/SOURCES.txt'
+[2.754s] writing manifest file '../../build/camera_processing_pkg/camera_processing_pkg.egg-info/SOURCES.txt'
+[2.754s] running build
+[2.754s] running build_py
+[2.754s] creating /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg
+[2.755s] copying camera_processing_pkg/image_node.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg
+[2.757s] copying camera_processing_pkg/__init__.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg
+[2.757s] copying camera_processing_pkg/utils.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg
+[2.760s] copying camera_processing_pkg/filters.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg
+[2.763s] running install
+[2.771s] running install_lib
+[2.810s] creating /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg
+[2.810s] copying /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg/image_node.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg
+[2.810s] copying /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg/__init__.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg
+[2.810s] copying /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg/utils.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg
+[2.811s] copying /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build/lib/camera_processing_pkg/filters.py -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg
+[2.812s] byte-compiling /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg/image_node.py to image_node.cpython-312.pyc
+[2.816s] byte-compiling /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg/__init__.py to __init__.cpython-312.pyc
+[2.819s] byte-compiling /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg/utils.py to utils.cpython-312.pyc
+[2.819s] byte-compiling /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg/filters.py to filters.cpython-312.pyc
+[2.820s] running install_data
+[2.821s] creating /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/share/ament_index/resource_index/packages
+[2.822s] copying resource/camera_processing_pkg -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/share/ament_index/resource_index/packages
+[2.822s] copying package.xml -> /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/share/camera_processing_pkg
+[2.823s] running install_egg_info
+[2.862s] Copying ../../build/camera_processing_pkg/camera_processing_pkg.egg-info to /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages/camera_processing_pkg-0.0.0-py3.12.egg-info
+[2.869s] running install_scripts
+[3.079s] Installing image_node script to /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/camera_processing_pkg
+[3.085s] writing list of installed files to '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/install.log'
+[3.135s] Invoked command in '/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/src/camera_processing_pkg' returned '0': PIXI_PROMPT=(my_ros2_project) PYTHONPATH=/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/prefix_override:/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/kadirtorunoglu/Desktop/ros2_image_pipeline/install/camera_processing_pkg/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=3 _=/usr/bin/env /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/.pixi/envs/default/bin/python3.12 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_processing_pkg build --build-base /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/build install --record /Users/kadirtorunoglu/Desktop/ros2_image_pipeline/build/camera_processing_pkg/install.log --install-scripts $base/lib/camera_processing_pkg --single-version-externally-managed install_data

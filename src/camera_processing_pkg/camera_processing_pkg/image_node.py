@@ -1,13 +1,3 @@
-from PIL import Image
-from filters import grayscale
-from filters import resize_image
-from filters import rotate_image
-from filters import blur
-from utils import image_info
-from filters import adjust_brightness
-from filters import flip_horizontal
-from filters import add_text_watermark
-
 import rclpy
 from rclpy.node import Node
 from sensor_msgs.msg import Image
@@ -16,51 +6,61 @@ import cv2
 from PIL import Image as PILImage
 import numpy as np
 
-class ImageProcessorNode(Node):
+# Filtreyi dahil ettiğimiz yer (az önce düzelttiğin haliyle)
+from camera_processing_pkg.filters import grayscale
+
+class MacWebcamNode(Node):
     def __init__(self):
-        super().__init__('image_processor')
+        super().__init__('mac_webcam_node')
         
-        # 1. ADIM: Kameradan gelen /image_raw kanalına abone ol
-        self.subscription = self.create_subscription(
-            Image, 
-            '/image_raw', 
-            self.image_callback, 
-            10)
-        
-        # 4. ADIM (Hazırlık): İşlenmiş resmi basacağımız /image_processed kanalını oluştur
-        self.publisher_ = self.create_publisher(Image, '/image_processed', 10)
-        
-        # ROS ve Python resimleri arasındaki çevirmenimiz
+        # processed_data kanalına yayın yapacağız
+        self.publisher_ = self.create_publisher(Image, '/processed_data', 10)
         self.bridge = CvBridge()
         
-        self.get_logger().info("Görüntü düğümü ayağa kalktı! Kameradan veri bekleniyor...")
+        # Mac'in kendi web kamerasını açar (0 ID'si ile)
+        self.cap = cv2.VideoCapture(0, cv2.CAP_AVFOUNDATION)
+        self.cap.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
+        self.cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
+        
+        # Yaklaşık 30 FPS hızında çalışması için zamanlayıcı
+        self.timer = self.create_timer(0.033, self.timer_callback)
+        
+        self.get_logger().info("Mac Webcam Node çalışıyor! Görüntü /processed_data kanalına basılıyor...")
 
-    def image_callback(self, msg):
+    def timer_callback(self):
+        ret, frame = self.cap.read()
+        if not ret:
+            self.get_logger().error("Kameradan görüntü alınamadı.")
+            return
+
         try:
-            # 2. ADIM: ROS mesajını al, OpenCV formatına, oradan da Pillow'a çevir
-            cv_image = self.bridge.imgmsg_to_cv2(msg, "bgr8")
-            cv_image_rgb = cv2.cvtColor(cv_image, cv2.COLOR_BGR2RGB)
+            # 1. OpenCV formatından (BGR) Pillow formatına (RGB) çevir
+            cv_image_rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
             pil_img = PILImage.fromarray(cv_image_rgb)
 
-            # 3. ADIM: Sizin filtreleri uygula (Kaan ve Deniz'in eklediklerini de buraya dizebilirsiniz)
+            # 2. Filtreyi uygula
             processed_pil = grayscale(pil_img)
-            processed_pil = adjust_brightness(processed_pil, 1.2)
             
-            # 4. ADIM: Filtrelenmiş Pillow resmini tekrar ROS mesajına çevir ve yayınla
+            # 3. Tekrar OpenCV formatına çevir
             processed_cv = cv2.cvtColor(np.array(processed_pil), cv2.COLOR_RGB2BGR)
+
+            # 4. ROS mesajına dönüştür ve yayınla
             ros_image_msg = self.bridge.cv2_to_imgmsg(processed_cv, "bgr8")
-            
             self.publisher_.publish(ros_image_msg)
 
         except Exception as e:
-            self.get_logger().error(f"Görüntü işlenirken bir şey patladı: {e}")
+            self.get_logger().error(f"İşleme sırasında hata: {e}")
+
+    def destroy_node(self):
+        self.cap.release()
+        super().destroy_node()
 
 def main(args=None):
     rclpy.init(args=args)
-    node = ImageProcessorNode()
+    node = MacWebcamNode()
     
     try:
-        rclpy.spin(node) # Kodun kapanmasını engeller, sürekli çalışmasını sağlar
+        rclpy.spin(node)
     except KeyboardInterrupt:
         pass
     finally:
@@ -69,6 +69,3 @@ def main(args=None):
 
 if __name__ == '__main__':
     main()
-
-
-    
